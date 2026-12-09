@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gojoin.oritsugu.com/sitemap.xml
